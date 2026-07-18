@@ -8,7 +8,7 @@ character (id: 45) {
   species
 }
 }
-respuesta:
+respuesta 1:
 {
   "data": {
     "character": {
@@ -20,3 +20,110 @@ respuesta:
   }
 }
 
+consulta dos
+query consult2  {
+characters (page: 2) {
+info {
+count
+pages
+}
+ results {
+ id
+ name
+}
+}
+}
+ resultado 2: 
+
+{
+  "data": {
+    "characters": {
+      "info": {
+        "count": 826,
+        "pages": 42
+      },
+      "results": [
+        {
+          "id": "21",
+          "name": "Aqua Morty"
+        },
+        {
+          "id": "22",
+          "name": "Aqua Rick"
+        },
+        {
+          "id": "23",
+          "name": "Arcade Alien"
+        },
+        {
+          "id": "24",
+          "name": "Armagheadon"
+        },
+        {
+          "id": "25",
+          "name": "Armothy"
+        },
+        {
+          "id": "26",
+          "name": "Arthricia"
+        },
+        {
+          "id": "27",
+          "name": "Artist Morty"
+        },
+        {
+          "id": "28",
+          "name": "Attila Starwar"
+        },
+        {
+          "id": "29",
+          "name": "Baby Legs"
+        },
+        {
+          "id": "30",
+          "name": "Baby Poopybutthole"
+        },
+        {
+          "id": "31",
+          "name": "Baby Wizard"
+        },
+        {
+          "id": "32",
+          "name": "Bearded Lady"
+        },
+        {
+          "id": "33",
+          "name": "Beebo"
+        },
+        {
+          "id": "34",
+          "name": "Benjamin"
+        },
+        {
+          "id": "35",
+          "name": "Bepisian"
+        },
+        {
+          "id": "36",
+          "name": "Beta-Seven"
+        },
+        {
+          "id": "37",
+          "name": "Beth Sanchez"
+        },
+        {
+          "id": "38",
+          "name": "Beth Smith"
+        },
+        {
+          "id": "39",
+          "name": "Beth Smith"
+        },
+        {
+          "id": "40",
+          "name": "Beth's Mytholog"
+        }
+      ]
+    }
+  }
+}
