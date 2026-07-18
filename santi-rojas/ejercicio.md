@@ -1,5 +1,5 @@
 consulta uno
-1. personaje por id: 
+#1. personaje por id: 
 query consult1 {
 character (id: 45) {
  id
